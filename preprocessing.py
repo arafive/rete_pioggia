@@ -11,8 +11,8 @@ import pandas as pd
 from sklearn.model_selection import KFold
 
 lista_possibili_cartelle_lavoro = [
-    '/media/daniele/Daniele2TB/test/rete_pioggia',
-    '/run/media/daniele.carnevale/Daniele2TB/test/rete_pioggia',
+    '/media/daniele/Daniele2TB/repo/rete_pioggia',
+    '/run/media/daniele.carnevale/Daniele2TB/repo/rete_pioggia',
     '/project/meteo/DanieleC/rete_pioggia'
 ]
 
